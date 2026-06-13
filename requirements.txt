@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+playwright
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pydantic-settings
+python-dotenv
+httpx
+pytest
+pytest-asyncio
